@@ -26,6 +26,21 @@ Assume this sample `README.md` in entire specification pages.
 
     ...
 
+## Usage
+
+```bash
+Usage: md-toc FILE [options]
+
+Options:
+    -h, --help          
+    -b, --bullet        
+    -t, --indent        
+        --max-depth     
+        --min-depth     
+    -h, --header        
+        --no-header 
+```
+
 ## Generating basic ToC
 
 ```bash
