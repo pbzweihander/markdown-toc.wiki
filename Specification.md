@@ -93,7 +93,6 @@ output:
 - default:
   - `bullet`: `"1."`
   - `indent`: `4`
-    - if `bullet` is specified but `indent` is not, default `indent` is `2`
 
 ## Limiting the depth of headers
 
