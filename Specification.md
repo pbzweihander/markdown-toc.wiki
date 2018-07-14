@@ -88,7 +88,7 @@ output:
 
 - default:
   - `min-depth`: `0`
-  - `max-depth`: `null`
+  - `max-depth`: None
 
 ## Customizing header of ToC
 
@@ -128,6 +128,8 @@ output:
             1. [Launch nukes](#Launch-nukes)
                 1. [Discard nukes](#Discard-nukes)
 
+- default: Unset
+
 ## Print the full markdown file
 
 ```bash
@@ -161,8 +163,12 @@ This command will print full markdown file with replaced ToC.
   - else will be placed between the top Level 1 Heading and the following Level 2 Heading
     - if there is other text in this location, ToC will be located at the end of the text
 
+- default: unset
+
 ### Replacing the original file
 
 ```bash
 md-toc README.md --inline --replace
 ```
+
+- default: unset
