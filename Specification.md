@@ -169,12 +169,11 @@ output:
 
 This command will print full markdown file with replaced ToC.
 
-ToC's will be placed at:
-
-- After the Level 1 Heading
-- Before the any other Level 2 Heading
-- If there is ToC Section (`## Table of Contents` or desired heading with `--header` option) already, it will be replaced.
-- If there is no Level 1 Heading, ToC will be placed at the top of the file.
+- ToC's will be placed at:
+  - if there is ToC Section (`## Table of Contents` or desired heading with `--header` option) already, it will be replaced.
+  - else if there is no Level 1 Heading on top of the file, ToC will be placed at the top of the file.
+  - else will be placed between the top Level 1 Heading and the following Level 2 Heading
+    - if there is other text in this location, ToC will be located at the end of the text
 
 ### Replacing the original file
 
