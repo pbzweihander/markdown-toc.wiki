@@ -28,7 +28,7 @@ Assume this sample `README.md` in entire specification pages.
 
 ## Generating basic ToC
 
-```
+```bash
 md-toc README.md
 ```
 
@@ -47,7 +47,7 @@ output:
 
 ## Customizing bullets
 
-```
+```bash
 md-toc README.md --bullet "-" --indent 2
 ```
 
@@ -64,32 +64,15 @@ output:
         - [Launch nukes](#Launch-nukes)
           - [Discard nukes](#Discard-nukes)
 
-- without `indent` option, the indentation will be:
-  - if `bullet` is `"1."` -> 4
-  - else -> 2
-- default: "1." with indent 4
+- default:
+  - `bullet`: `"1."`
+  - `indent`: `4`
+    - if `bullet` is specified but `indent` is not, default `indent` is `2`
 
 ## Limiting the depth of headers
 
-```
-md-toc README.md --depth 1
-```
-
-output:
-
-    ## Table of Contents
-
-    1. [Sample](#Sample)
-        1. [Table of Contents](#Table-of-Contents)
-        1. [Installation](#Installation)
-        1. [Usage](#Usage)
-
-- default: 0
-
-## Skipping headers
-
-```
-md-toc README.md --skip-header 0
+```bash
+md-toc README.md --mindepth 1 --maxdepth 2
 ```
 
 output:
@@ -102,11 +85,14 @@ output:
         1. [Build yourself](#Build-yourself)
     1. [Usage](#Usage)
         1. [Launch nukes](#Launch-nukes)
-            1. [Discard nukes](#Discard-nukes)
+
+- default:
+  - `mindepth`: `0`
+  - `maxdepth`: `null`
 
 ## Customizing header of ToC
 
-```
+```bash
 md-toc README.md --header "# ToC"
 ```
 
@@ -123,11 +109,11 @@ output:
             1. [Launch nukes](#Launch-nukes)
                 1. [Discard nukes](#Discard-nukes)
 
-- default: "## Table of Contents"
+- default: `"## Table of Contents"`
 
 ### Without header
 
-```
+```bash
 md-toc README.md --no-header
 ```
 
@@ -144,8 +130,8 @@ output:
 
 ## Print the full markdown file
 
-```
-md-toc README.md --replace
+```bash
+md-toc README.md --inline
 ```
 
 output:
@@ -177,6 +163,6 @@ This command will print full markdown file with replaced ToC.
 
 ### Replacing the original file
 
-```
-md-toc README.md --replace --inline
+```bash
+md-toc README.md --inline --replace
 ```
