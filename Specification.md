@@ -28,7 +28,7 @@ Assume this sample `README.md` in entire specification pages.
 
 ## Usage
 
-```bash
+```
 Usage: md-toc FILE [options]
 
    FILE        The Markdown file to parse for table of contents,
@@ -44,6 +44,7 @@ Options:
                         Min depth of headers to include.
     -h, --header {str}  Custom header of the ToC. (default: "## Table of
                         Contents")
+        --no-link       Exclude links in ToC
         --no-header     Exclude the header of ToC
     -i, --inline        With this flag, the full markdown file will be printed
                         with ToC.
@@ -114,6 +115,25 @@ output:
 - default:
   - `min-depth`: `0`
   - `max-depth`: None
+
+## Excluding links
+
+```bash
+md-toc README.md --no-link
+```
+
+output:
+
+    ## Table of Contents
+
+    1. Sample
+        1. Table of Contents
+        1. Installation
+            1. Docker
+            1. Build yourself
+        1. Usage
+            1. Launch nukes
+                1. Discard nukes
 
 ## Customizing header of ToC
 
