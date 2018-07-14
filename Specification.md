@@ -64,6 +64,9 @@ output:
         - [Launch nukes](#Launch-nukes)
           - [Discard nukes](#Discard-nukes)
 
+- without `indent` option, the indentation will be:
+  - if `bullet` is `"1."` -> 4
+  - else -> 2
 - default: "1." with indent 4
 
 ## Limiting the depth of headers
