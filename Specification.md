@@ -72,7 +72,7 @@ output:
 ## Limiting the depth of headers
 
 ```bash
-md-toc README.md --mindepth 1 --maxdepth 2
+md-toc README.md --min-depth 1 --max-depth 2
 ```
 
 output:
@@ -87,8 +87,8 @@ output:
         1. [Launch nukes](#Launch-nukes)
 
 - default:
-  - `mindepth`: `0`
-  - `maxdepth`: `null`
+  - `min-depth`: `0`
+  - `max-depth`: `null`
 
 ## Customizing header of ToC
 
