@@ -39,9 +39,9 @@ Options:
     -b, --bullet {str}  Custom bullet of the ToC list. (default: "1.")
         --indent {int}  Indentation of the ToC list. (default: 4)
         --max-depth {int}
-                        Max depth of headers to include. (default: 0)
+                        Max depth of headers to include.
         --min-depth {int}
-                        Min depth of headers to include.
+                        Min depth of headers to include. (default: 0)
     -h, --header {str}  Custom header of the ToC. (default: "## Table of
                         Contents")
         --no-link       Exclude links in ToC
