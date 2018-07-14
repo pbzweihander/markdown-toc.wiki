@@ -1,5 +1,3 @@
-# Specification
-
 Assume this sample `README.md`.
 
     # Sample
