@@ -31,14 +31,25 @@ Assume this sample `README.md` in entire specification pages.
 ```bash
 Usage: md-toc FILE [options]
 
+   FILE        The Markdown file to parse for table of contents,
+               or "-" to read from stdin
+
 Options:
-    -h, --help          
-    -b, --bullet        
-    -t, --indent        
-        --max-depth     
-        --min-depth     
-    -h, --header        
-        --no-header 
+    -h, --help          print this help message
+    -b, --bullet {str}  Custom bullet of the ToC list. (default: "1.")
+        --indent {int}  Indentation of the ToC list. (default: 4)
+        --max-depth {int}
+                        Max depth of headers to include. (default: 0)
+        --min-depth {int}
+                        Min depth of headers to include.
+    -h, --header {str}  Custom header of the ToC. (default: "## Table of
+                        Contents")
+        --no-header     Exclude the header of ToC
+    -i, --inline        With this flag, the full markdown file will be printed
+                        with ToC.
+    -r, --replace       Should be used with --inline option and FILE should
+                        not be stdin. The original file will be replace
+                        instead of printing to standard output.
 ```
 
 ## Generating basic ToC
