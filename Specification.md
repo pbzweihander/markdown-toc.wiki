@@ -116,6 +116,34 @@ output:
   - `min-depth`: `0`
   - `max-depth`: None
 
+## Extracting links
+
+```bash
+md-toc README.md --extract-link
+```
+
+output:
+
+    ## Table of Contents
+
+    1. [Sample]
+        1. [Table of Contents]
+        1. [Installation]
+            1. [Docker]
+            1. [Build yourself]
+        1. [Usage]
+            1. [Launch nukes]
+                1. [Discard nukes]
+
+    [Sample]: #Sample
+    [Table of Contents]: #Table-of-Contents
+    [Installation]: #Installation
+    [Docker]: #Docker
+    [Build yourself]: #Build-yourself
+    [Usage]: #Usage
+    [Launch nukes]: #Launch-nukes
+    [Discard nukes]: #Discard-nukes
+
 ## Excluding links
 
 ```bash
